@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <!-- maximum-scale=1: 아이폰에서 입력칸을 누를 때 화면이 확대되지 않게 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, shrink-to-fit=no" />
+    <title>AI보좌관</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="icons/icon-192.png" />
+    <meta name="theme-color" content="#1F3A5F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="AI보좌관" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #1f3a5f;
+      }
+      body {
+        overflow: hidden;
+        margin: 0;
+        /* 아이폰에서 입력칸을 누를 때 화면이 확대되거나 튕기지 않게 */
+        -webkit-text-size-adjust: 100%;
+        overscroll-behavior: none;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/ai-bojwagwan/favicon.ico"/></head>
+
+  <body>
+    <noscript>AI보좌관을 쓰려면 JavaScript를 켜 주세요.</noscript>
+    <div id="root"></div>
+  <script src="/ai-bojwagwan/_expo/static/js/web/index-fb0f477854212ad4db5402f34175b7b4.js" defer></script>
+</body>
+</html>
